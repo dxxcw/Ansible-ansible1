@@ -1,0 +1,8 @@
+{"timestamp":19912359,"category":"webcompatreporting","name":"reason_dropdown","extra":{"glean_timestamp":"1748510046103","setting":"required"}}
+{"timestamp":19913220,"category":"nimbus_events","name":"enrollment","extra":{"experiment_type":"rollout","branch":"treatment","glean_timestamp":"1748510046963","experiment":"upgrade-spotlight-rollout"}}
+{"timestamp":19913373,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1748510047116"}}
+{"timestamp":19913408,"category":"addons_manager","name":"manage","extra":{"method":"disable","glean_timestamp":"1748510047151","addon_id":"screenshots@mozilla.org","source":"system-addon","addon_type":"extension"}}
+{"timestamp":19942487,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1748510076230"}}
+{"timestamp":19945250,"category":"addons_manager","name":"manage","extra":{"addon_id":"gmp-gmpopenh264","glean_timestamp":"1748510078993","method":"uninstall","source":"gmp-plugin","addon_type":"other"}}
+{"timestamp":20338600,"category":"search.engine.default","name":"changed","extra":{"new_display_name":"Google","new_engine_id":"google-b-e","new_submission_url":"https://www.google.com/search?client=firefox-b-e&channel=entpr&q=","change_source":"engine-update","previous_engine_id":"google-b-e","glean_timestamp":"1748510472343","new_load_path":"[app]google@search.mozilla.org"}}
+{"timestamp":23542563,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1748825981867"}}

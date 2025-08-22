@@ -1,0 +1,7 @@
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+
+192.168.10.11 ansible1.example.com ansible1
+192.168.10.12 ansible2.example.com ansible2
+192.168.10.13 ansible3.example.com ansible3
+192.168.10.14 ansible4.example.com ansible4

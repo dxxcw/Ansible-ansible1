@@ -1,0 +1,1 @@
+{"timestamp":19913220,"category":"nimbus_events","name":"enrollment","extra":{"experiment_type":"rollout","branch":"treatment","glean_timestamp":"1748510046963","experiment":"upgrade-spotlight-rollout"}}
